@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Relog/Desktop/Gimbal_Control_Board/Software/Gimbal_Control_Board/build/Debug/cmake_install.cmake",
+		"C:/Users/Relog/Desktop/Gimbal_Control_Board/Software/Gimbal_Control_Board/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
